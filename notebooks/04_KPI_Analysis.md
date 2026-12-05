@@ -1,0 +1,1 @@
+# 04 — KPI Analysis\nDefine and document the Machine Health Index, production speed, defect density, error frequency, and efficiency distribution.\n

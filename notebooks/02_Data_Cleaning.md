@@ -1,0 +1,1 @@
+# 02 — Data Cleaning\nParse date/time, investigate repeated machine-timestamp pairs, validate ranges, standardize categories, and save a separate cleaned dataset.\n

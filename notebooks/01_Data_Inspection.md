@@ -1,0 +1,1 @@
+# 01 — Data Inspection\nLoad the original CSV, inspect shape, columns, data types, missing values, duplicates, and summary statistics.\n
