@@ -32,6 +32,4 @@ The original uploaded dataset is stored in `dataset/Thales_Group_Manufacturing.c
 4. Perform exploratory analysis and calculate documented KPIs.
 5. Build and validate diagnostic/modeling components.
 6. Build the Streamlit dashboard.
-7. Prepare the research paper and executive summary.
 
-Do not overwrite the original dataset. Record assumptions, thresholds and cleaning decisions.
