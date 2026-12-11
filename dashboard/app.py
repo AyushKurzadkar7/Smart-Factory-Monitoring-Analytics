@@ -238,12 +238,25 @@ if not MODEL_PATH.exists():
     st.error(f"Model not found: {MODEL_PATH}")
     st.stop()
 
+
 try:
-    df = load_data(str(DATA_PATH), DATA_PATH.stat().st_mtime)
-    model = load_model(str(MODEL_PATH), MODEL_PATH.stat().st_mtime)
+    df = load_data(
+        str(DATA_PATH),
+        DATA_PATH.stat().st_mtime
+    )
 except Exception as error:
-    st.error(f"Unable to load project files: {error}")
+    st.error(f"Dataset loading failed: {error}")
     st.stop()
+
+try:
+    model = load_model(
+        str(MODEL_PATH),
+        MODEL_PATH.stat().st_mtime
+    )
+except Exception as error:
+    st.error(f"Machine learning model loading failed: {error}")
+    st.stop()
+
 
 required_columns = [
     "Machine_ID", "Operation_Mode", "Temperature_C", "Vibration_Hz",
