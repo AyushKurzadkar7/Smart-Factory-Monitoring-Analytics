@@ -1,10 +1,9 @@
+
+streamlit
 pandas
 numpy
-matplotlib
-seaborn
 plotly
 scipy
 scikit-learn==1.9.1
-streamlit
+joblib
 openpyxl
-jupyter
